@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source srcset="assets/header.svg" type="image/svg+xml">
+    <img src="assets/header.png" alt="midad: Markdown files that run. A terminal showing midad run hello.md printing 10.">
+  </picture>
+</p>
+
 <h1 align="center">midad</h1>
 
 <p align="center">Markdown files that run.</p>

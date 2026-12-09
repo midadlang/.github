@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="midad">
+  <title>midad</title>
+  <rect width="512" height="512" rx="112" fill="#131D36"/>
+  <path d="M 116 186 L 156 186 L 200 242 L 244 186 L 284 186 L 284 330 L 244 330 L 244 242 L 200 286 L 156 242 L 156 330 L 116 330 Z" fill="#F4F1EA"/>
+    <path d="M 356 182 L 398 182 L 398 242 L 356 287 Z" fill="#F2B13D"/>
+    <path d="M 378 292 A 19 19 0 1 0 378 330 A 19 19 0 1 0 378 292 Z" fill="#F2B13D"/>
+</svg>
